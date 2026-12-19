@@ -1,43 +1,91 @@
 {
-  "updated_at": "18 Dec 2026, 06:11 AM IST",
-  "total_scanned": 45,
-  "total_cards": 3,
+  "updated_at": "19 Dec 2026, 06:11 AM IST",
+  "total_scanned": 75,
+  "total_cards": 7,
   "cards": [
     {
-      "category": "India & Economy",
-      "headline": "India Seals Historic Trade Deals with EU, US, and Canada in Major Policy Shift",
-      "body": "India has finalized landmark trade agreements with the European Union, the United States, and Canada within a single week, connecting the nation to 30 countries that make up half of global GDP. The European pact alone will slash customs tariffs on over 99% of Indian exports and 96% of EU shipments. While opening domestic markets brings tougher foreign competition, officials expect the agreements to drive massive foreign investments and expand industrial exports significantly.",
+      "category": "Local",
+      "headline": "PWD Invites Tenders for Nine Bridge Projects Across Udupi District",
+      "body": "The Public Works Department has invited tenders for constructing and reconstructing nine critical bridges across Udupi district. These infrastructure works are designed to replace deteriorating structures, improve village connectivity, and prevent flood disruptions during monsoon seasons. Contractors and engineering firms can submit bids through the Karnataka e-procurement portal as officials expedite administrative approvals to start ground construction before the rains. The projects represent significant civil works for local infrastructure development.",
+      "impact_label": "⚠️ Risk / Opportunity",
+      "impact_text": "Local civil contractors and material dealers can supply TMT steel, cement, and aggregates as procurement gets underway for these nine bridge sites.",
+      "source": "Construction World / The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWXJtYWk0RGh4QmVtcjdxbXItcm5GX1FJczFtVnFYMW9CeW8yd3hOQnVUWnAtdDhZdlRWQjV6VUF1dmpDZHlrSmtGc0Y5SnRfeU15VWl6WVpDdFdDelN6VEVyeFRhenJZT1E4LURIZWU2OGJOSnZiT3o3S2I1UDc4M3FKQlo2M19Nei1fNkZ5UnZRUzdRcnhBQ3pFeWNsbkFVcE0yU0dYdm5kbU9mTGduc0xweUJWOXdSaXdKNDNNd1MtaFM4dFp1ZkZaN1ZhMy1XZHBxWUFlTnhUNHJR?oc=5",
+      "watchlist_match": true,
+      "verified": true,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "category": "Local",
+      "headline": "NTT DATA Explores Tech Expansion Across Mangaluru and Udupi Hubs",
+      "body": "Global information technology giant NTT DATA is evaluating plans to expand operations into Karnataka's coastal belt, specifically targeting Mangaluru and Udupi. Company executives met Karnataka IT Minister Priyank Kharge to assess talent pipelines, commercial office space, and incentives under the state’s 'Beyond Bengaluru' policy. Establishing delivery centres in the twin coastal districts aims to leverage regional engineering graduates. If executed, the move will boost white-collar employment and stimulate local commercial property development.",
       "impact_label": "💡 Why It Matters",
-      "impact_text": "This historic pivot towards free trade with major developed economies will lower import tariffs and open massive export corridors, though domestic manufacturers will face increased competition.",
-      "source": "Economic Times - Economy",
+      "impact_text": "Corporate IT expansion into Udupi and Mangaluru strengthens the regional economy, supporting long-term commercial construction and residential housing demand.",
+      "source": "YourStory.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWWZidTJ5SlpXWEpIcnk3MDI2OXIxLWxZRGpVRUw0bTM1YnhFNlNaTXZIQWl3RUpaUDlCRW1FZERqSnJpSXFLZW5YY0t4TzNBdmRYRHh4ZXdlektBcnNNZ2xDX0c5ZVRzcVRuY0JEeUhEaVhKQy1PTDFIQ1RBYkFRTmZ5U2cyZVJFZTVaNGxyQzllUDFjczhHSjVfSG9hcmFOcXFj?oc=5",
+      "watchlist_match": true,
+      "verified": false,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "category": "Local",
+      "headline": "Karnataka Plans 1 GW Sustainable Coastal Data Centre in Mangaluru",
+      "body": "The Karnataka government is exploring the establishment of India's first sustainable coastal data centre park in Mangaluru, aiming for up to 1 gigawatt capacity. The initiative intends to leverage sea-water cooling technologies and coastal renewable energy to sharply lower operating expenses and environmental impact. State authorities are identifying suitable land parcels and evaluating high-voltage power connectivity. The project seeks to establish coastal Karnataka as a green digital infrastructure hub competing with Mumbai and Chennai.",
+      "impact_label": "⚠️ Risk / Opportunity",
+      "impact_text": "Developing large-scale data centres in coastal Karnataka will drive heavy commercial construction, requiring high-grade structural steel, ready-mix concrete, and electrical infrastructure.",
+      "source": "ET Datacenters / ANI News / Realty Plus Magazine",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMm9tTHBWcGhRTlU4S0N3MlkzRkVoeTc5MnNFMVctdno3WS02MjEtM0RZQ3lqNEdqUmV5b0RENklkdUtNcElDaGg1dVZLUDRRTUZTMlVuUjA2T1B3OE1tRUNudmc4ZUhwdFkwdkhZSWNGOV9yYlBadTRwaThGMXFwV2tqbWpXU3hRelM4TzV2RXIyV09CRWlsaFB4dUJDeV90NTI5cnJYd3dqcEdEVWluM0xEazBSbkFfZkUzdkQ3cjNuS2V0NncwNEM0azQ1cDgyT1VnZThmazdwWGdFSkdHWU5SU09tLWV3Nkhn0gHwAUFVX3lxTE50VmJCd2M2M1hHUDBGb3R6bFJhSnZGeDFhQmc2NU1yMmE4cHgzLXAyX1BUV3BBcjFfZEgxNG1CSURKR0U2TGVIV0paWmxNVXdjcW9QTDVrRVFXTno2V1lfOGVrVXpGT3luYzUwMThjall4d1oyRTFjZENnQW9ILVZiZmRjX09FTHdFb3YxWlQwZWowSFU2TkZ3YmFVci1jWmtYRnhzcE1fdXJGSU9YNTJhQkJwajc3N2hSbC0xb21EOHNEMWlaTTlGc3kxMnhhd0VaQzVUbmpZbnhycWRlUkM4eXQ2dFRXaWdkX0FxMjJSWA?oc=5",
+      "watchlist_match": false,
+      "verified": true,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "category": "Building & Trade",
+      "headline": "Cement Prices Likely to Rise Up to ₹15 Per Bag",
+      "body": "Cement manufacturers are planning to hike prices by ₹10 to ₹15 per 50 kg bag as input cost pressures intensify. Rising prices of imported coal, pet coke, and transportation fuels have squeezed operating margins for major producers in recent months. While construction activity is picking up after monsoon disruptions, manufacturers are attempting price increases to pass on cost burdens to institutional buyers, trade distributors, and retail consumers across southern and western markets.",
+      "impact_label": "📌 How This Impacts You",
+      "impact_text": "Review current cement inventory and adjust customer price quotes immediately to protect retail margins before manufacturers implement the ₹15 per bag hike.",
+      "source": "ET EnergyWorld",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZkJGT2N0Y1pZRXphdEtSSEpMbkJRWWlzb2M5c3d2Mmg4bE9UcXlPYTllVFVXTlVzSEpEZzlDMGtxNkJuWUZRX3JmSmo4R2hjMGI1ei1EUWJnOGxNSk9famxvZlVNLS1PckgyWEdzRFBXZVhTQWdjUEQ0aW5xQW1uOFBjNi1PV0ZyamVySFpxc3BKcFR2cE95T1NlbWxibjdScHlWVTFDNnprQkZmZmV2SDlVamNFLVZYTk1lTGw3ZHZNbVkzOExOSkNHZWRRRUY1cl9YN2JfOG9rUUJfX1prZUphV1czc1U2WTlqbl9HWdIB9AFBVV95cUxNVFFkTmVJYng0VXl6R1daYnpUYThaLVJ1eWV6U2RKcVh0RmkzblRLRnlwVmx3eFBTcUZyNmxZa0tFNnY2MkdDX3NhSjlqMk5TMWtmbVZjNHNRRUZxQkoyRE1QM1lNXzRsUUltSWJfU21VRnoyWmZNUF9zRkVrekFJLVNkaVVaWXk5MVhCc0U3dThGN1hkd1FuWklSSWpSX3NpN0VIdUtDeXBMbWh1SGZ0d1hjTF9xMGxnRGhHY1hXME1kbmhqdzE5UlZuS2tYWGxHS3dBcEEzaFJMTWs2TmdtTU9yTjRrb250MXd6Vk91eEhWUnZ4?oc=5",
+      "watchlist_match": false,
+      "verified": false,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "category": "Building & Trade",
+      "headline": "Domestic Rebar Prices Show Divergent Trends Across Indian Steel Hubs",
+      "body": "Domestic steel rebar prices showed mixed movements across Indian markets this week as regional demand patterns varied. In Mumbai, rebar prices edged upward following short-term inventory restocking by distributors, while mills in Raipur and other central hubs reduced prices due to sluggish buying from real estate developers. Secondary mills report cautious sentiment among builders, with trade buyers avoiding large forward orders. Overall domestic steel demand remains stable but sensitive to fluctuations in raw material costs.",
+      "impact_label": "📌 How This Impacts You",
+      "impact_text": "Avoid building excessive TMT rebar stock; maintain back-to-back procurement matching active local construction orders to hedge against regional price volatility.",
+      "source": "Shanghai Metals Market",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc211M2VycW1MWnU0VWZhLVF4SHhLbDhjcVAycVZVYXpmOS1Yd0FJTFUwN3p3bUNjdENScDNSZzBsWF9kalhrSGZxUEZZckRZV2RwQUNCb0dSVk43dlVxYzlDWGJaOE1fQ0g4b1JMa2V3am5Saks1MWVqeTBVclZXN2R2V0tfSVhlZ280ZXFBcm9abmY3YTFXdVI4bWExZVZnZ2lxNEVNV2stTGhGRTROdkhQd2tNWkFTZXpsRFVJOHRoaGNNdDZ3WWRrRTUtUU5XLVZR?oc=5",
+      "watchlist_match": false,
+      "verified": true,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "category": "Building & Trade",
+      "headline": "High Court Rules Transfer of Existing Leasehold Rights Exempt from GST",
+      "body": "In a landmark tax ruling, the Allahabad High Court held that transferring existing leasehold rights is not a taxable supply under GST. The court clarified that an assignment merely transfers the remaining lease duration rather than constituting a fresh leasing service. This distinction provides vital relief for businesses and commercial property holders facing disputed tax notices. Affected commercial entities can rely on this decision to challenge adverse assessments and seek refunds for taxes deposited under protest.",
+      "impact_label": "💡 Why It Matters",
+      "impact_text": "Commercial property owners and businesses acquiring transferred industrial or commercial leases can avoid 18% GST levies under this clear High Court ruling.",
+      "source": "Economic Times",
+      "link": "https://economictimes.indiatimes.com/news/economy/policy/leasehold-rights-and-the-limits-of-gst/articleshow/136850849.cms",
+      "watchlist_match": false,
+      "verified": false,
+      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1624530,resizemode-75,msid-136850849/news/economy/policy/leasehold-rights-and-the-limits-of-gst.jpg"
+    },
+    {
+      "category": "India & Economy",
+      "headline": "India Seals Historic Free Trade Pacts With US, EU, and Canada",
+      "body": "India has finalized landmark trade agreements with the United States, the European Union, and Canada within six days, marking an unprecedented opening toward developed economies. Together, these pacts cover 30 nations representing half of global gross domestic product. While domestic manufacturers face greater foreign competition, the deals secure duty-free access for Indian engineering goods, electronics, and labour-intensive exports. The agreements signal a strategic transition toward integrating India into global supply chains and attracting foreign industrial investments.",
+      "impact_label": "💡 Why It Matters",
+      "impact_text": "Long-term integration with major Western markets will reduce import tariffs on advanced machinery and boost nationwide industrial manufacturing and construction growth.",
+      "source": "Economic Times",
       "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-seals-3-trade-deals-in-6-days-links-30-nations-accounting-for-50-of-global-gdp-piyush-goyal/articleshow/136806637.cms",
       "watchlist_match": false,
       "verified": true,
       "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-119828,resizemode-75,msid-136806637/news/economy/foreign-trade/india-seals-3-trade-deals-in-6-days-links-30-nations-accounting-for-50-of-global-gdp-piyush-goyal.jpg"
-    },
-    {
-      "category": "India & Economy",
-      "headline": "Eighth Pay Commission May Force Pause in India's Fiscal Deficit Reduction Plans",
-      "body": "A new report from Morgan Stanley warns that the upcoming Eighth Central Pay Commission could pressure government finances and halt India’s fiscal deficit consolidation. The government had aimed to lower the fiscal deficit to 4.3% of GDP by FY28, but salary and pension hikes are projected to cost between 0.3% and 0.5% of GDP. While higher tax collections could cushion the blow, rising public wage bills may restrict capital spending on major infrastructure projects.",
-      "impact_label": "💡 Why It Matters",
-      "impact_text": "Heavy government salary commitments could slow down central capital expenditure on infrastructure, while simultaneously boosting consumer spending power across government employees.",
-      "source": "Economic Times - Economy",
-      "link": "https://economictimes.indiatimes.com/news/economy/finance/indias-once-in-a-decade-government-pay-revision-could-force-a-rethink-of-its-fiscal-deficit-plans/articleshow/136778424.cms",
-      "watchlist_match": false,
-      "verified": false,
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-126436,resizemode-75,msid-136778424/news/economy/finance/indias-once-in-a-decade-government-pay-revision-could-force-a-rethink-of-its-fiscal-deficit-plans.jpg"
-    },
-    {
-      "category": "India & Economy",
-      "headline": "India Business Activity Reaches Seven-Month High in December Despite Softening Confidence",
-      "body": "India's overall business activity accelerated to a seven-month high in December, driven by stronger domestic demand across both manufacturing and service sectors, according to the latest PMI survey data. Factories reported robust order books and higher output volumes. However, overall business confidence softened compared to November, and employment growth remained modest as business owners adopted a cautious approach toward long-term wage commitments and global trade uncertainties heading into the new fiscal year.",
-      "impact_label": "💡 Why It Matters",
-      "impact_text": "Solid manufacturing growth indicates healthy commercial demand across the country, though tempered business sentiment suggests caution around long-term hiring and capital expansion.",
-      "source": "Economic Times - Economy",
-      "link": "https://economictimes.indiatimes.com/news/economy/indicators/india-business-growth-hits-7-month-high-but-confidence-dips-pmi-shows/articleshow/136778300.cms",
-      "watchlist_match": false,
-      "verified": false,
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-322082,resizemode-75,msid-136778300/news/economy/indicators/india-business-growth-hits-7-month-high-but-confidence-dips-pmi-shows.jpg"
     }
   ]
 }
